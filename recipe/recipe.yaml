@@ -1,6 +1,6 @@
 context:
   name: lerna
-  version: "2.2.2"
+  version: "2.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 39cf334c1e2e4510f3b30afc02de236ced7b737a03af314757fc8e1176b98b07
+  sha256: 4f7c7642ae4d81dc2519e83e8b32e483973969007faa44f02f22691640a53d43
 
 build:
   number: 0
