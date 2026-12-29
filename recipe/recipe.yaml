@@ -1,6 +1,6 @@
 context:
   name: lerna
-  version: "2.2.2"
+  version: "2.3.0"
 
 package:
   name: ${{ name|lower }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 39cf334c1e2e4510f3b30afc02de236ced7b737a03af314757fc8e1176b98b07
+  sha256: 4f7c7642ae4d81dc2519e83e8b32e483973969007faa44f02f22691640a53d43
 
 build:
   number: 0
@@ -37,14 +37,14 @@ requirements:
     - python
     - pip
     - hatchling
-    - hatch-rs >=0.1.4
+    - hatch-rs >=0.6.1
     - if: is_abi3
       then:
         - python-abi3
   run:
     - python
     - omegaconf >=2.2.3,<3
-    - packaging
+    - pyyaml >=5.1.0
 
 tests:
   - python:
@@ -66,12 +66,13 @@ about:
   license: Apache-2.0
   license_file:
     - LICENSE
+    - NOTICE
     - THIRDPARTY.yml
   summary: |
     A high-performance configuration framework for Python applications, built with Rust.
     Lerna is a rewrite of Facebook's Hydra configuration framework.
-  homepage: https://github.com/nbprint/lerna
-  repository: https://github.com/nbprint/lerna
+  homepage: https://github.com/1kbgz/lerna
+  repository: https://github.com/1kbgz/lerna
 
 extra:
   recipe-maintainers:
