@@ -3,14 +3,14 @@ About lerna-feedstock
 
 Feedstock license: [BSD-3-Clause](https://github.com/conda-forge/lerna-feedstock/blob/main/LICENSE.txt)
 
-Home: https://github.com/nbprint/lerna
+Home: https://github.com/1kbgz/lerna
 
 Package license: Apache-2.0
 
 Summary: A high-performance configuration framework for Python applications, built with Rust.
 Lerna is a rewrite of Facebook's Hydra configuration framework.
 
-Development: https://github.com/nbprint/lerna
+Development: https://github.com/1kbgz/lerna
 
 Current build status
 ====================
